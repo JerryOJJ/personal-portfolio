@@ -1,0 +1,237 @@
+:root {
+  --text-7xl: 4.5rem;
+  --text-7xl--line-height: 1;
+  --tw-leading: 1;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #121c22;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+}
+
+div.logo {
+  padding: 15px;
+}
+
+.logo li a {
+  color: #c4c4c4;
+  font-family: Chillax, sans-serif;
+  font-weight: 800;
+  font-size: larger;
+  text-decoration: none;
+}
+
+.nav-links li a {
+  display: flex;
+  color: #c4c4c4;
+  font-family: Chillax, sans-serif;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.nav-links li a:hover {
+  background-color: #f5f3f317;
+  border-radius: 15px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding: 3rem 10%;
+}
+
+.hero-image {
+  flex-shrink: 0;
+  width: 340px;
+  height: 340px;
+  border-radius: 30%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.intro {
+  display: block;
+  width: 50%;
+}
+
+.intro h1 {
+  flex: 1;
+  font-family: Chillax, sans-serif;
+  font-size: var(--text-7xl);
+  line-height: var(--tw-leading, var(--text-7xl--line-height));
+}
+
+.intro p {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #c4c4c4;
+}
+
+.stack {
+  display: flex;
+  padding: 20px;
+  justify-content: space-around;
+  background-color: oklch(0.928 0.006 264.531);
+}
+
+.stack i {
+  font-size: 5rem;
+}
+
+.about {
+  display: flex;
+  justify-content: space-around;
+  padding: 130px 20px 50px 20px;
+  background-color: oklch(42.393% 0.00005 271.152);
+}
+
+.about-me {
+  display: block;
+}
+
+.projects {
+  display: block;
+}
+
+.about-me {
+  width: 40%;
+}
+
+.about,
+h2 {
+  color: #c4c4c4;
+  font-family: Chillax, sans-serif;
+}
+
+.about,
+p {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #c4c4c4;
+}
+
+.about button,
+.projects button {
+  background: #35424a;
+  color: #ffffff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.about button:hover,
+.projects button:hover {
+  background: #ffffff;
+  color: #35424a;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  overflow: hidden;
+}
+
+footer {
+  background: oklch(0.26 0.019 237.69);
+  text-align: center;
+  margin-top: 40px;
+  padding: 10px 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  min-height: 200px;
+}
+
+footer h4{
+  color: #c4c4c4ab;
+  font-family: Chillax, sans-serif;
+}
+
+footer p{
+  color: #c4c4c456;
+  font-family: "Poppins", sans-serif;
+  font-size: tiny;
+}
+
+.social-links a{
+  color: #c4c4c4ab;
+  font-size: 1.5rem;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.social-links a:hover {
+  color: #111;
+}
+
+h1,
+h3, h4 {
+  color: #c4c4c4;
+  font-family: Chillax, sans-serif;
+}
+
+.project {
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  margin: 20px 0;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  background: #35424a;
+  color: #ffffff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #e8491d;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 3rem 5%;
+  }
+
+  .hero-image {
+    width: 220px;
+    height: 220px;
+  }
+}

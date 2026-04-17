@@ -1,0 +1,499 @@
+:root {
+  --text-7xl: 4.5rem;
+  --text-7xl--line-height: 1;
+  --tw-leading: 1;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #121c22;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.hamburger {
+  display: none;
+  color: #c4c4c4;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+#close-icon {
+  display: none;
+}
+
+.logo {
+  color: #c4c4c4;
+  font-family: Chillax, sans-serif;
+  font-weight: 800;
+  font-size: larger;
+  text-decoration: none;
+  padding: 15px;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav-links li a {
+  display: flex;
+  color: #c4c4c4;
+  font-family: Chillax, sans-serif;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.nav-links li a:hover {
+  background-color: #f5f3f317;
+  border-radius: 15px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  background-color: #121c22;
+  color: #c4c4c4;
+}
+
+.container {
+  margin: 70px auto;
+  padding: 0 5%;
+  overflow: hidden;
+}
+
+.about-intro {
+  padding: 2rem 1.5rem;
+  transform: rotate(-3deg) scaleX(1.2);
+  background-color: #1d2b3363;
+}
+
+.about-into-container {
+  gap: 2rem;
+  margin: 0 auto;
+  max-width: 1000px;
+  transform: rotate(3deg);
+}
+
+.rotate {
+  transform: rotate(-5deg);
+  margin-bottom: 0;
+}
+
+.name {
+  padding: 0.5rem 1.1rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  background-color: rgb(208, 255, 0);
+  color: black;
+  margin-bottom: 5px;
+}
+
+.headline {
+  color: #c4c4c4;
+  font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-size: clamp(2.3rem, 5vw, 3.5rem);
+  line-height: 1.05;
+  margin-top: 4%;
+}
+
+.role {
+  color: yellow;
+}
+
+.ux {
+  text-decoration: underline;
+  text-decoration-color: rgba(216, 112, 147, 0.46);
+}
+
+.lead {
+  margin-top: 0.8rem;
+  font-size: 1rem;
+  color: rgba(196, 196, 196, 0.75);
+  line-height: 1.8;
+}
+
+.highlight {
+  background-color: rgb(208, 255, 0);
+  color: black;
+  padding: 0 0.2rem;
+}
+
+.about-intro img {
+  width: 45%;
+  max-width: 520px;
+  border-radius: 20px;
+  margin: 20px 10%;
+  transform: rotate(4deg);
+}
+
+.about-intro img:hover {
+  transform: rotate(0);
+  transition: 0.1s;
+}
+
+.about-section {
+  text-align: center;
+  width: 90%;
+  margin: 90px auto 0 auto;
+  padding-top: 40px;
+}
+
+.about-section h2 {
+  font-family: Chillax, sans-serif;
+  font-size: clamp(2.3rem, 4vw, 3.5rem);
+  color: #c4c4c4;
+}
+
+.about-section p {
+  text-align: left;
+  font-family: "Poppins", sans-serif;
+  color: #c4c4c4;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.about-section .p1 {
+  font-size: 1.1rem;
+}
+
+.about-section .p2 {
+  font-style: italic;
+  background-color: rgba(196, 196, 196, 0.08);
+  padding: 2rem;
+  border-radius: 12px;
+  border-left: 5px solid rgb(208, 255, 0);
+  margin: 1.5rem 0;
+}
+
+.about-section-skills {
+  margin: 22% 0;
+}
+
+.about-section-skills h2 {
+  font-family: Chillax, sans-serif;
+  font-size: clamp(2.3rem, 4vw, 3.5rem);
+  color: #c4c4c4;
+}
+
+.skills {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 15px;
+}
+
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  background-color: rgba(196, 196, 196, 0.08);
+  padding: 1.75rem;
+  border-left: 5px solid #e8a87c;
+  border-right: 5px solid #e8a87c;
+  border-radius: 16px;
+  margin: 1.5rem 0;
+}
+
+.skills span {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-family: "Poppins", sans-serif;
+  color: #c4c4c4;
+  text-align: center;
+}
+
+.skills span i {
+  font-size: 3rem;
+}
+
+.about-section-yellow {
+  text-align: center;
+  background-color: rgb(208, 255, 0);
+  color: black;
+  padding: 2.5rem 1.5rem;
+  margin-bottom: 15%;
+  border-radius: 24px;
+}
+
+.about-section-yellow h2 {
+  font-family: Chillax, sans-serif;
+  font-size: clamp(2.3rem, 4vw, 3.5rem);
+}
+
+.about-section-yellow p {
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+
+.about-list-section {
+  width: 100%;
+  text-align: center;
+  margin: 50px auto;
+  padding-top: 40px;
+}
+
+.about-list-section h2 {
+  font-family: Chillax, sans-serif;
+  font-size: clamp(2.3rem, 4vw, 3.5rem);
+  color: #c4c4c4;
+  margin-bottom: 1.2rem;
+}
+
+.about-list-section p {
+  text-align: left;
+  font-family: "Poppins", sans-serif;
+  color: #c4c4c4;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+.list div {
+  width: 170px;
+  background-color: rgba(54, 54, 54, 0.08);
+  padding: 50px;
+  border-radius: 16px;
+}
+
+.l1 {
+  border-bottom: 5px solid rgb(255, 166, 0);
+}
+
+.l2 {
+  border-bottom: 5px solid rgb(0, 255, 0);
+}
+
+.l3 {
+  border-bottom: 5px solid rgb(0, 47, 255);
+}
+
+.l4 {
+  border-bottom: 5px solid rgb(255, 0, 149);
+}
+
+.about-list-section a {
+  text-decoration: none;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 0.95rem 1.35rem;
+  background: #e8a87c;
+  color: #0a1115;
+  border-radius: 999px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+}
+
+footer {
+  color: rgba(196, 196, 196, 0.67);
+  font-family: Chillax, sans-serif;
+  background: hsl(222 18% 10%);
+  text-align: center;
+  padding: 1.5rem 5%;
+}
+
+@media (max-width: 320px) {
+  nav .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+    margin-top: 12px;
+  }
+
+  .hamburger .hide {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background-color: #121c22;
+    padding: 1rem 0;
+    z-index: 99;
+  }
+
+  .nav-links li a {
+    display: block;
+    padding: 1rem 10%;
+    color: #ccc;
+  }
+
+  .nav-links li a:hover {
+    background-color: #1e2e38;
+    color: #fff;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .about-intro {
+    padding: 2rem 1.5rem;
+    transform: rotate(-3deg) scaleX(1.3);
+    background-color: #1d2b3363;
+  }
+
+  .about-intro img {
+    width: 90%;
+    max-width: 520px;
+    border-radius: 20px;
+    margin: 0px 16px;
+    transform: rotate(4deg);
+  }
+
+  .about-intro img:hover {
+    transform: rotate(0);
+    transition: 0.1s;
+  }
+}
+
+@media (min-width: 321px) and (max-width: 768px) {
+  nav .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+    margin-top: 12px;
+  }
+
+  .hamburger .hide {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background-color: #121c22;
+    padding: 1rem 0;
+    z-index: 99;
+  }
+
+  .nav-links li a {
+    display: block;
+    padding: 1rem 10%;
+    color: #ccc;
+  }
+
+  .nav-links li a:hover {
+    background-color: #1e2e38;
+    color: #fff;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .name {
+    padding: 0.5rem 1.1rem;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    background-color: rgb(208, 255, 0);
+    color: black;
+    margin: 5px 0 20px 20px;
+  }
+
+  .headline {
+    text-align: center;
+    color: #c4c4c4;
+    font-family: "Bitcount Grid Double", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-size: clamp(2.3rem, 5vw, 3.5rem);
+    line-height: 1.05;
+    margin-top: 4%;
+  }
+
+  .lead {
+    text-align: center;
+    margin: 0.8rem 1.8rem;
+    width: 90%;
+    font-size: 1rem;
+    color: rgba(196, 196, 196, 0.75);
+    line-height: 1.8;
+  }
+
+  .about-intro {
+    padding: 2rem 1.5rem;
+    transform: rotate(-3deg) scaleX(1.3);
+    background-color: #1d2b3363;
+  }
+
+  .about-intro img {
+    width: 50%;
+    max-width: 520px;
+    border-radius: 20px;
+    margin: 20px 10%;
+    transform: rotate(4deg);
+  }
+
+  .about-intro img:hover {
+    transform: rotate(0);
+    transition: 0.1s;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .headline {
+    text-align: center;
+    color: #c4c4c4;
+    font-family: "Bitcount Grid Double", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-size: clamp(2.3rem, 5vw, 3.5rem);
+    line-height: 1.05;
+    margin-top: 4%;
+  }
+
+  .lead {
+    text-align: center;
+    margin-top: 0.8rem;
+    font-size: 1rem;
+    color: rgba(196, 196, 196, 0.75);
+    line-height: 1.8;
+  }
+}

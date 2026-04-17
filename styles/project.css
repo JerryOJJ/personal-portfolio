@@ -1,0 +1,236 @@
+:root {
+  --text-7xl: 4.5rem;
+  --text-7xl--line-height: 1;
+  --tw-leading: 1;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #121c22;
+}
+
+.nav-links {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.hamburger {
+  display: none;
+  color: #c4c4c4;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+#close-icon {
+  display: none;
+}
+
+.logo {
+  color: #c4c4c4;
+  font-family: Chillax, sans-serif;
+  font-weight: 800;
+  font-size: larger;
+  text-decoration: none;
+  padding: 15px;
+}
+
+.nav-links li a {
+  display: flex;
+  color: #c4c4c4;
+  font-family: Chillax, sans-serif;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.nav-links li a:hover {
+  background-color: #f5f3f317;
+  border-radius: 15px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #121c22;
+}
+
+main {
+  padding: 3rem 5%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+main h5 {
+  color: rgba(196, 196, 196, 0.68);
+  font-family: Chillax, sans-serif;
+  letter-spacing: 0.22em;
+}
+
+.projects-overview {
+  width: 100%;
+  max-width: 780px;
+}
+
+.projects-overview h1 {
+  font-family: Chillax, sans-serif;
+  font-weight: 600;
+  font-size: clamp(2rem, 4vw, 2.4rem);
+  line-height: 1.1;
+  color: #ffffff;
+}
+
+.projects-overview p {
+  font-family: Poppins, sans-serif;
+  color: rgba(196, 196, 196, 0.75);
+  margin-top: 1rem;
+  line-height: 1.75;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid rgba(38, 32, 66, 0.6);
+  margin-top: 2.5rem;
+}
+
+.project-1,
+.projects {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.project-box {
+  width: 100%;
+  min-height: 295px;
+  padding: 1.5rem;
+  background-color: hsl(232 50% 7%);
+  border: 1px solid rgba(38, 32, 66, 0.9);
+  border-radius: 20px;
+  position: relative;
+}
+
+.project-box h2 {
+  font-family: Chillax, sans-serif;
+  margin: 0 0 1rem 0;
+}
+
+.project-box h2 a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.project-box ul {
+  color: rgba(196, 196, 196, 0.75);
+  font-family: Poppins, sans-serif;
+  line-height: 1.8;
+  margin-bottom: 50px;
+  padding-left: 1.25rem;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+  position: absolute;
+  bottom: 0;
+}
+
+.tools span {
+  color: #747475;
+  font-family: Chillax, sans-serif;
+  font-weight: 900;
+  font-size: 0.75rem;
+  border: 1px solid #747475;
+  border-radius: 999px;
+  padding: 0.6rem 0.85rem;
+}
+
+footer {
+  color: rgba(196, 196, 196, 0.7);
+  font-family: Chillax, sans-serif;
+  background: hsl(222 18% 10%);
+  text-align: center;
+  margin-top: 40px;
+  padding: 1.5rem 0;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  nav .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+    margin-top: 12px;
+  }
+
+  .hamburger .hide {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background-color: #121c22;
+    padding: 1rem 0;
+    z-index: 99;
+  }
+
+  .nav-links li a {
+    display: block;
+    padding: 1rem 10%;
+    color: #ccc;
+  }
+
+  .nav-links li a:hover {
+    background-color: #1e2e38;
+    color: #fff;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .project-1,
+  .projects {
+    display: block;
+  }
+
+  .DMS-box,
+  .map-box {
+    margin-bottom: 35px;
+  }
+
+  .project-box {
+    width: auto;
+    height: min-content;
+    padding: 1.5rem;
+    background-color: hsl(232 50% 7%);
+    border: 1px solid rgba(38, 32, 66, 0.9);
+    border-radius: 20px;
+    position: relative;
+  }
+}
+
+@media (max-width: 354px) {
+  .Urban-dolls span {
+    font-size: xx-small;
+  }
+}
